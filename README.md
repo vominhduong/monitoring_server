@@ -40,24 +40,24 @@ Bạn có thể thay đổi giá trị ngưỡng và tên dịch vụ theo nhu c
 
 ## hướng dẫn sử dụng
 ### cài đặt công cụ gửi mail
-   sudo apt update
-   sudo apt install mailutils msmtp msmtp-mta -y
-   mail --version
+   #### sudo apt update
+   #### sudo apt install mailutils msmtp msmtp-mta -y
+   #### mail --version
 
 ### Cấu hình gửi mail SMTP
    sudo nano /etc/msmtprc
-   defaults
-   auth           on
-   tls            on
-   tls_trust_file /etc/ssl/certs/ca-certificates.crt
-   logfile        /var/log/msmtp.log
+   #### defaults
+   #### auth           on
+   #### tls            on
+   #### tls_trust_file /etc/ssl/certs/ca-certificates.crt
+   #### logfile        /var/log/msmtp.log
 
-   account        default
-   host           smtp.gmail.com
-   port           587
-   from           your_email@gmail.com
-   user           your_email@gmail.com
-   password       your_app_password
+   #### account        default
+   #### host           smtp.gmail.com
+   #### port           587
+   #### from           your_email@gmail.com
+   #### user           your_email@gmail.com
+   #### password       your_app_password
 ### Tự động chạy bằng Cron Job
    */5 * * * * /path_script
 
